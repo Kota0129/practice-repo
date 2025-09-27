@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.heading-line {
+    border: none;
+    height: 2px;
+    background-color: #333;
+    width: 50%;
+    margin: 20px auto;
+}
